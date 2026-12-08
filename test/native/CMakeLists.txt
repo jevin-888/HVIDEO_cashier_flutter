@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.14)
+project(cashier_speech_test LANGUAGES CXX)
+add_executable(cashier_speech_test service_call_speech_test.cpp ../../windows/runner/service_call_speech.cpp)
+target_compile_features(cashier_speech_test PRIVATE cxx_std_17)
+target_compile_definitions(cashier_speech_test PRIVATE NOMINMAX)
+target_link_libraries(cashier_speech_test PRIVATE sapi ole32 shlwapi)
